@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Mini Feedback App
+A clean and responsive web application for collecting and displaying user feedback. Built with Next.js (App Router), supporting localStorage persistence, in-memory API routes, and modern UI practices.
 
-## Getting Started
+Features
+Modern Next.js app with App Router structure
 
-First, run the development server:
+Submit feedback (name, email, message) via form
 
-```bash
+View submitted feedback instantly below the form
+
+Data stored in localStorage for browser persistence
+
+API routes for POST/GET requests using in-memory storage
+
+Responsive, clean design (custom CSS/Tailwind ready)
+
+Bonus: Optionally supports feedback deletion or editing
+
+Technologies
+Next.js (latest, App Router)
+
+React
+
+LocalStorage (for browser persistence)
+
+API Route Handlers (for backend requests)
+
+Tailwind CSS or Plain CSS (based on your setup)
+
+Getting Started
+Prerequisites
+Node.js (v18+ recommended)
+
+npm or yarn
+
+Installation
+Clone the repository:
+
+git clone https://github.com/your-username/mini-feedback-app.git
+cd mini-feedback-app
+Install dependencies:
+
+npm install
+Start the development server:
+
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Usage
+Fill out the form (Name, Email, Feedback) and submit.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Your feedback will be saved in localStorage and posted to the in-memory backend.
 
-## Learn More
+All submitted feedbacks are shown below the form.
 
-To learn more about Next.js, take a look at the following resources:
+Customization
+To enable advanced persistence, follow additional instructions to add SQLite/Prisma.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+For custom styling, edit components to use Tailwind CSS or update the CSS classes/styles.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To allow feedback deletion, extend the FeedbackPage and form logic with delete functions.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+License
+This project is open source under the MIT License.
